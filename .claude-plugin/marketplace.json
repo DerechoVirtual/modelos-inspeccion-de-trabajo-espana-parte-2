@@ -1,0 +1,28 @@
+{
+  "name": "modelos-inspeccion-de-trabajo-espana-parte-2",
+  "owner": {
+    "name": "Derecho Virtual",
+    "url": "https://jurisprudenciator.lexiaipro.org"
+  },
+  "metadata": {
+    "description": "Inspección de Trabajo y sanciones: 19 formularios revisados el 17-11-2026, cada uno convertido en una skill que lo rellena paso a paso (actas de infracción, alegaciones, recurso de alzada, requerimientos, LISOS, RD 928/1998). Parte 2 de 3: recursos (parte), escritos y solicitudes (parte). Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "modelos-inspeccion-de-trabajo-espana-parte-2",
+      "source": "./",
+      "description": "Inspección de Trabajo y sanciones: 19 formularios revisados el 17-11-2026, cada uno convertido en una skill que lo rellena paso a paso (actas de infracción, alegaciones, recurso de alzada, requerimientos, LISOS, RD 928/1998). Parte 2 de 3: recursos (parte), escritos y solicitudes (parte). Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+      "version": "1.0.0",
+      "category": "legal",
+      "keywords": [
+        "jurisprudenciator",
+        "legal",
+        "españa",
+        "formularios",
+        "modelos",
+        "inspeccion-de-trabajo-y-sanciones"
+      ]
+    }
+  ]
+}
